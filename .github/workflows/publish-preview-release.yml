@@ -1,0 +1,65 @@
+name: Publish v0.1.0-alpha.1 preview release
+
+on:
+  workflow_run:
+    workflows: ["Tests"]
+    types: [completed]
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  publish-preview:
+    if: ${{ github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the tested commit
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha }}
+
+      - name: Create GitHub pre-release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: v0.1.0-alpha.1
+          RELEASE_TITLE: "SimBizz's WhatsApp Campaign Studio v0.1.0-alpha.1"
+          TESTED_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          if gh release view "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Release $RELEASE_TAG already exists; nothing to do."
+            exit 0
+          fi
+
+          cat > "$RUNNER_TEMP/release-notes.md" <<'NOTES'
+          ## First public preview
+
+          SimBizz's WhatsApp Campaign Studio is a self-hosted campaign manager built for the official Meta WhatsApp Business Platform Cloud API.
+
+          ### Included
+          - Contact management and UTF-8 CSV import
+          - Contact groups and audience management
+          - Consent recording and opt-out handling
+          - Campaign creation using Meta-approved WhatsApp templates
+          - Delivery, read and failure updates through Meta webhooks
+          - Dry-run mode enabled by default
+          - Docker and Docker Compose deployment
+
+          ### Requirements
+          - Docker Engine and Docker Compose, or Python 3.12+
+          - Meta WhatsApp Business Cloud API credentials for live messaging
+          - HTTPS endpoint for public Meta webhook delivery
+
+          ### Important
+          This is an early alpha preview, not a production-readiness claim. Test with dry-run mode first. Live messaging requires valid Meta credentials, approved templates and appropriate recipient consent. This application does not automate personal WhatsApp accounts or provide free-form bulk messaging.
+
+          ### Licence
+          Source-available under the SimBizz Use-Only Licence. Use and self-hosting of unmodified copies are permitted under its terms. Modification and derivative works are not permitted without prior written permission from SimBizz. This is not an OSI-approved open-source licence.
+          NOTES
+
+          gh release create "$RELEASE_TAG" \
+            --repo "$GITHUB_REPOSITORY" \
+            --target "$TESTED_SHA" \
+            --title "$RELEASE_TITLE" \
+            --notes-file "$RUNNER_TEMP/release-notes.md" \
+            --prerelease

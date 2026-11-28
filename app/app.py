@@ -341,7 +341,7 @@ def create_app(test_config: dict[str, Any] | None = None) -> Flask:
         valid_user = hmac.compare_digest(username, app.config["APP_USERNAME"])
         valid_pass = hmac.compare_digest(password, app.config["APP_PASSWORD"])
         if not (valid_user and valid_pass):
-            return Response("Authentication required", 401, {"WWW-Authenticate": 'Basic realm="WhatsApp Campaign Studio"'})
+            return Response("Authentication required", 401, {"WWW-Authenticate": 'Basic realm="SimBizz's WhatsApp Campaign Studio"'})
         return None
 
     @app.after_request

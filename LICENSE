@@ -1,21 +1,61 @@
-MIT License
+SimBizz Use-Only Licence (SUL)
+Version 1.0 — 2026
 
-Copyright (c) 2026 WhatsApp Campaign Studio contributors
+Copyright (c) 2026 SimBizz. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. Permission to use
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Subject to this licence, SimBizz grants every individual and organisation worldwide a
+non-exclusive, royalty-free permission to download, install, run, host and use the
+unmodified Software for personal, internal, educational and commercial purposes.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+You may make copies of the unmodified Software for backup or deployment. You may
+redistribute the unmodified Software, provided that you include this licence and retain
+all copyright, ownership, trademark and attribution notices.
+
+2. Restrictions
+
+Unless SimBizz gives you prior written permission, you may not:
+
+- modify, adapt, translate, alter or create derivative works of the Software;
+- publish, distribute, sublicense or provide modified versions of the Software;
+- remove, obscure or change any SimBizz ownership, copyright or attribution notice;
+- rebrand the Software or represent it as software owned by another person or entity; or
+- claim ownership of the Software or any part of it that is owned by SimBizz.
+
+3. Ownership
+
+The Software and all intellectual-property rights in the original materials owned by
+SimBizz remain the property of SimBizz. This licence grants permission to use the
+Software; it does not sell, assign or transfer ownership to you.
+
+4. Third-party components
+
+This licence applies only to the extent SimBizz has the right to license the relevant
+material. Third-party libraries, tools, fonts, assets and other components remain
+subject to their own licences and notices. Nothing in this licence removes or limits
+rights granted by those third-party licences.
+
+5. No endorsement
+
+This licence does not grant permission to use SimBizz names, logos or trademarks as
+endorsements, or to suggest that SimBizz sponsors or certifies your use.
+
+6. Termination
+
+Permission under this licence terminates automatically if you materially breach its
+terms. Upon termination, you must stop using and distributing the Software. Sections
+concerning ownership, third-party rights and disclaimers continue to apply.
+
+7. Disclaimer
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE AND NON-INFRINGEMENT. TO THE MAXIMUM EXTENT PERMITTED BY LAW, SIMBIZZ WILL NOT
+BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS
+USE.
+
+8. Licence status
+
+This is a source-available, use-only licence. It is not an open-source licence and
+does not grant permission to modify the Software.

@@ -1,6 +1,6 @@
-# WhatsApp Campaign Studio
+# SimBizz's WhatsApp Campaign Studio
 
-A small, self-hosted campaign manager for the **official Meta WhatsApp Business Platform Cloud API**. It provides contact import, audience groups, template-based campaigns, webhook delivery updates and opt-out handling.
+A small, self-hosted campaign manager from **SimBizz**, built for the **official Meta WhatsApp Business Platform Cloud API**. It provides contact import, audience groups, template-based campaigns, webhook delivery updates and opt-out handling.
 
 > This is an early MVP. It is not a WhatsApp Web bot, does not automate a personal WhatsApp account, and does not bypass Meta's messaging rules. Meta's platform charges may apply to messages sent in live mode.
 
@@ -17,7 +17,7 @@ A small, self-hosted campaign manager for the **official Meta WhatsApp Business 
 - Delivery/read/failure updates through Meta webhooks.
 - Opt-out keywords (`STOP`, `STOP ALL`, `UNSUBSCRIBE`, `CANCEL`, `END`, `QUIT`, `REMOVE`) received through webhooks are applied to matching contacts.
 - Docker deployment with a persistent SQLite volume.
-- MIT licence and GitHub Actions tests.
+- SimBizz Use-Only Licence and GitHub Actions tests.
 
 ## Requirements
 
@@ -28,7 +28,7 @@ A small, self-hosted campaign manager for the **official Meta WhatsApp Business 
 ## Quick start with Docker
 
 ```bash
-git clone https://github.com/razorjetinz/whatsapp-campaign-studio.git
+git clone https://github.com/SimBizz-Services/whatsapp-campaign-studio.git
 cd whatsapp-campaign-studio
 cp .env.example .env
 ```
@@ -169,9 +169,9 @@ No Meta credentials are required for the test suite. Tests use temporary SQLite 
 | `DATABASE_PATH` | SQLite database file | No |
 | `PORT` | Web server port | No (defaults to `8080`) |
 
-## License
+## Licence
 
-MIT. See [LICENSE](LICENSE).
+This project is source-available under the **SimBizz Use-Only Licence**. Everyone may use and self-host the unmodified software, including for commercial purposes. You may not modify, adapt, translate, rebrand or distribute modified versions without prior written permission from SimBizz. Ownership of original project materials owned by SimBizz remains with SimBizz. This is **not an open-source licence**. Third-party components remain subject to their own licences. See [LICENSE](LICENSE) for the full terms.
 
 ## Trademark note
 
